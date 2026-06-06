@@ -185,7 +185,7 @@ where
         values.retain(|v| *v <= max);
     }
 
-    values.sort();
+    values.sort_unstable();
     values.dedup();
     let count = values.len().try_into().unwrap();
 
